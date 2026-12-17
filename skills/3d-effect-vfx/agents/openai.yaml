@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Effect VFX"
+  short_description: "3D 게임 스킬의 연출 분석, 셰이더 제작과 실시간 프리뷰 검수"
+  default_prompt: "$3d-effect-vfx 를 사용해 참고 영상의 동작과 재질을 분석하고, 독창적인 3D 게임 이펙트를 구현해 재생 가능한 시안으로 보여줘."

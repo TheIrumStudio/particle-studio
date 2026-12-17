@@ -1,0 +1,6 @@
+{
+  "name":"particle-studio-site","private":true,"type":"module",
+  "scripts":{"build":"node build.mjs && node check-public.mjs","start":"node serve.mjs","preview":"node build.mjs --offline && node check-public.mjs","check":"node check-public.mjs"},
+  "dependencies":{"three":"0.180.0"},
+  "devDependencies":{"esbuild":"0.28.2"}
+}

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060a10">
+<title>Particle Studio — Interactive Three.js gallery</title>
+<meta name="description" content="Explore ten sculptures made of 148,000 particles. Drag to rotate, or replay the light that builds the room.">
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<meta property="og:title" content="Particle Studio">
+<meta property="og:site_name" content="Particle Studio">
+<meta property="og:description" content="Interactive Three.js gallery">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="./site.css" integrity="{{STYLE_SRI}}">
+<meta property="og:image" content="https://theirumstudio.github.io/particle-studio/social.jpg">
+<style>
+.intro h1{font-size:clamp(72px,min(8.7vw,15vh),184px)}
+@media(max-width:760px),(orientation:portrait){.intro h1{font-size:min(12vw,9svh)}.intro p{font-size:clamp(12px,3.5vw,16px)}}
+@media(max-width:480px){nav a[href="#work"]{display:none}.brand{font-size:16px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" class="symbols" aria-hidden="true"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+</defs></svg>
+<main>
+<section class="hero" id="studio" aria-label="Particle gallery">
+<canvas aria-label="Celestial Whale particle sculpture. Drag to rotate."></canvas><div class="shade"></div>
+<header>
+<a href="#studio" class="brand"><img src="./mark.svg" width="42" height="42" alt="">Particle Studio</a>
+<nav aria-label="Navigation"><a href="#studio" class="home">Gallery</a><a href="#expertise">Waves</a><a href="#work">Films</a><a href="https://github.com/TheIrumStudio/particle-studio" class="pill">GitHub <svg><use href="#out"/></svg></a></nav>
+</header>
+<div class="intro">
+<h1>Particle<br><em>Gallery</em></h1>
+<p>Ten sculptures. One cloud of light.<br>Drag to rotate. Use the arrows to morph.</p>
+<a class="inquiry" href="./effects.html">Launch the VFX player <svg><use href="#out"/></svg></a>
+</div>
+<div class="bar">
+<a class="scroll micro" href="#expertise"><svg><use href="#arrow"/></svg>Scroll to explore</a>
+<div class="player" hidden>
+<span id="caption" aria-live="polite"><span id="num" class="micro">01 / 10</span><span id="title">Celestial Whale</span></span>
+<button id="prev" aria-label="Previous sculpture"><svg><use href="#arrow"/></svg></button>
+<button id="next" aria-label="Next sculpture"><svg><use href="#arrow"/></svg></button>
+<div class="divider"></div>
+<button id="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M9 5v14M15 5v14" stroke-width="2.4"/></svg></button>
+<button id="replay" title="Replay the room" aria-label="Replay the room"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 6M4 4v6h6"/></svg></button>
+</div>
+</div>
+</section>
+<section id="expertise" class="block">
+<div class="micro label">Waves</div>
+<h2>Three wave studies</h2>
+<div class="field"><span class="micro no">01</span><div class="study" aria-hidden="true"></div>
+<div><h3>Creative Code</h3><h4>Radial wave</h4></div>
+<p>A pulse travels around a sphere. Its silhouette changes as each ring moves out of phase.</p></div>
+<div class="field"><span class="micro no">02</span><div class="study" aria-hidden="true"></div>
+<div><h3>Interaction</h3><h4>Displaced grid</h4></div>
+<p>An angled grid turns a change in height into a ripple of light.</p></div>
+<div class="field"><span class="micro no">03</span><div class="study" aria-hidden="true"></div>
+<div><h3>Motion Art</h3><h4>Twisted ribbon</h4></div>
+<p>A bank of curves twists around a shared axis. All three studies run without microphone input.</p></div>
+</section>
+<section id="work" aria-label="Films" aria-roledescription="carousel">
+<div class="showcase">
+<div class="work-head">
+<h2 class="micro label" lang="en">Selected work</h2>
+<h3 id="film-title" aria-live="polite" aria-atomic="true">Tide</h3>
+</div>
+<div class="cinema">
+<button type="button" class="film-side" id="film-prev" aria-label="Previous film"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15.5 3.5 7 12l8.5 8.5"/></svg></button>
+<div class="film-frame">
+<video muted playsinline preload="none" aria-labelledby="film-title" hidden></video>
+<button type="button" class="film-cover" aria-label="Play Tide">
+<img src="./films/tide.jpg" alt="" width="960" height="540" loading="lazy" draggable="false">
+<span class="film-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 20 12 7 19.5Z"/></svg>
+<span class="micro" lang="en">Play film</span><time>00:05</time></span>
+</button>
+</div>
+<button type="button" class="film-side" id="film-next" aria-label="Next film"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.5 3.5 17 12l-8.5 8.5"/></svg></button>
+</div>
+<div class="film-track" aria-label="Choose film" role="group">
+<button type="button" data-file="tide" data-duration="00:05" aria-current="true" aria-label="Tide"></button>
+<button type="button" data-file="eclipse" data-duration="00:05" aria-label="Eclipse"></button>
+<button type="button" data-file="lotus" data-duration="00:05" aria-label="Lotus"></button>
+</div>
+<p class="film-status" role="status"></p>
+</div>
+</section>
+<section class="block" id="contact">
+<div class="micro label">Source available · Noncommercial use</div>
+<h2>Make your own.</h2>
+<p>Try your own mesh in scene 05. For paid work, advertising or business use, get a written license first.</p>
+<div class="mail"><a href="https://github.com/TheIrumStudio/particle-studio">Get the code <svg><use href="#out"/></svg></a></div>
+<a class="inquiry" href="https://github.com/TheIrumStudio/particle-studio/blob/main/COMMERCIAL.md">Commercial licensing <svg><use href="#out"/></svg></a>
+</section></main>
+<footer lang="en">
+<div class="footer-row">
+<strong class="company"><img src="./mark.svg" width="28" height="28" alt="">Particle Studio</strong>
+<a class="to-top" href="#studio">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</div>
+
+<div class="footer-row credits">
+<small>© 2026 The Irum Studio Co., Ltd.</small>
+<a href="./LICENSE.txt">Noncommercial license</a>
+</div></footer>
+<script type="module" src="./studio.js" integrity="{{SCRIPT_SRI}}"></script>
+</body></html>

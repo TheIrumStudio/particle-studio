@@ -1,0 +1,4 @@
+interface:
+  display_name: "Particle Studio Site"
+  short_description: "빛의 윤곽선과 입자 조형물, 무음 영상이 있는 WebGL 랜딩페이지 제작"
+  default_prompt: "$particle-studio-site 스킬로 내 브랜드를 위한 3D 랜딩페이지를 제작하고 동작하는 미리보기를 보여줘."

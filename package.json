@@ -1,0 +1,15 @@
+{
+  "name": "particle-studio",
+  "version": "1.0.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "workspaces": ["skills/particle-studio-site/assets/site"],
+  "scripts": {
+    "build": "npm run build --workspace=particle-studio-site",
+    "start": "npm run build && npm start --workspace=particle-studio-site",
+    "preview": "npm run preview --workspace=particle-studio-site",
+    "effects": "node skills/3d-effect-vfx/assets/studio/src/pack.mjs out all",
+    "demo": "npm run build && npm run effects && node scripts/demo.mjs",
+    "test": "npm run demo && node --test scripts/verify.test.mjs"
+  }
+}

@@ -1,0 +1,37 @@
+in vec3 wp;
+in vec3 st;
+void main(){
+ if(wp.y<.002)discard;
+ float u=st.x,v=st.y,t=time;
+ float fade=ramp(0.,.28,wp.y)*ramp(.0,.41,tideRise(t));
+ if(fade<.015) discard;
+ vec2 q=vec2(13.*u+5.*st.z,.1+v*7.21-t*2.25);
+ q.x+=.27*sin(5.*v+11.*u+t);
+ vec3 f=turbulent(q*vec2(.86,.64));
+ vec2 warp=q+.49*(f.xy-.5)+.09*(turbulent(q*vec2(5.72,2.73)).xy-.5);
+ vec3 r=turbulent(warp*vec2(3.85,1.17));
+ float foam=wisps(warp*vec2(3.67,1.54));
+ float cloud=fb(warp*.76);
+ float dust=rough(warp*vec2(12.,6.));
+ float lane=fb(warp*vec2(14.,2.6));
+ float finger=wisps(warp*vec2(1.64,.7)+f.xy*.27);
+ float field=.31*cloud+.21*r.x+.16*dust+.16*lane+.16*foam;
+ float crown=ramp(.687,.96,v+.32*(field-.52));
+ float froth=ramp(.196,.028,v+.18*(field-.5));
+ float lace=ramp(.68,.86,field+.327*crown+.281*froth);
+ vec3 view=normalize(eyePos()-wp);
+ vec3 norm=normalize(cross(dFdx(wp),dFdy(wp)));
+ float fres=pow(1.-abs(dot(view,norm)),2.);
+ float bright=sat(.12+1.19*(field-.46)+.52*ramp(.32,.91,v)+.19*fres-.11*froth);
+ vec3 c=mix(vec3(.008,.041,.148),vec3(.024,.44,.721),sq(bright));
+ c+=vec3(.027,.33,.443)*bell((v-.744)*5.68)*(.61*f.x+.56*cloud);
+ c+=vec3(.14,.49,.72)*(.26*ramp(.51,.92,lane)*ramp(.42,.79,v)+.13*fres+.32*sq(finger)*foam);
+ float sheet=ramp(.41,.87,lane*.51+cloud*.26+dust*.28+finger*.13)*ramp(.43,.8,v);
+ c=mix(c,vec3(.71,.861,.987),sat(.53*lace+.34*crown+.256*froth+.51*sheet+.064*sq(dust)));
+ c+=vec3(.39,.68,.81)*sq(dust)*crown*.49;
+ c+=vec3(.49,.86,1.)*.26*bell((v-.91)*24.)*foam;
+ c=mix(vec3(.05,.15,.245),c,ramp(-9.,-2.,wp.z));
+ float lip=ramp(1.028,.912,v+.103*(.52-field)+.052*(.52*dust));
+ float breakage=ramp(.12,.8,field+.22*dust-.085);
+ color=vec4(c*.847,fade*mix(.33*breakage,1.,lip));
+}

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060a10">
+<title>Luma Lab — 실시간 3D와 모션 디자인</title>
+<meta name="description" content="빛과 입자로 만든 열 가지 조형물과 세 편의 무음 모션 스터디를 만나 보세요.">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<meta property="og:title" content="Luma Lab">
+<meta property="og:site_name" content="Luma Lab">
+<meta property="og:description" content="실시간 3D와 모션 디자인">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="/site.css" integrity="{{STYLE_SRI}}">
+</head>
+<body>
+<svg width="0" height="0" class="symbols" aria-hidden="true"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+</defs></svg>
+<main>
+<section class="hero" id="studio" aria-label="스튜디오 소개">
+<canvas aria-label="Celestial Whale 입자 조형물. 좌우로 드래그하면 회전합니다."></canvas><div class="shade"></div>
+<header>
+<a href="#studio" class="brand"><img src="/mark.svg" width="42" height="42" alt="">Luma Lab</a>
+<nav aria-label="메뉴"><a href="#studio" class="home">Studio</a><a href="#expertise">Expertise</a><a href="#work">Work</a><a href="#contact" class="pill">Contact <svg><use href="#out"/></svg></a></nav>
+</header>
+<div class="intro">
+<h1>Luma<br><em>Lab</em></h1>
+<p>빛의 선을 따라 공간이 열립니다.<br>드래그해서 입자 조형물을 돌려 보세요.</p>
+<a class="inquiry" href="mailto:hello@example.com">프로젝트 문의 <svg><use href="#out"/></svg></a>
+</div>
+<div class="bar">
+<a class="scroll micro" href="#expertise"><svg><use href="#arrow"/></svg>Scroll to explore</a>
+<div class="player" hidden>
+<span id="caption" aria-live="polite"><span id="num" class="micro">01 / 10</span><span id="title">Celestial Whale</span></span>
+<button id="prev" aria-label="이전 장면"><svg><use href="#arrow"/></svg></button>
+<button id="next" aria-label="다음 장면"><svg><use href="#arrow"/></svg></button>
+<div class="divider"></div>
+<button id="pause" aria-label="일시 정지"><svg viewBox="0 0 24 24"><path d="M9 5v14M15 5v14" stroke-width="2.4"/></svg></button>
+<button id="replay" title="공간 다시 생성" aria-label="공간 다시 생성"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 6M4 4v6h6"/></svg></button>
+</div>
+</div>
+</section>
+<section id="expertise" class="block">
+<div class="micro label">Expertise</div>
+<h2>What we do</h2>
+<div class="field"><span class="micro no">01</span><div class="study" aria-hidden="true"></div>
+<div><h3>Creative Code</h3><h4>크리에이티브 코딩</h4></div>
+<p>점의 위치와 밝기를 수식으로 정해 살아 움직이는 입체를 만듭니다.</p></div>
+<div class="field"><span class="micro no">02</span><div class="study" aria-hidden="true"></div>
+<div><h3>Interaction</h3><h4>인터랙션 디자인</h4></div>
+<p>손끝을 따라 시점을 바꾸고 화면 크기에 따라 빛의 밀도를 조정합니다.</p></div>
+<div class="field"><span class="micro no">03</span><div class="study" aria-hidden="true"></div>
+<div><h3>Motion Art</h3><h4>모션 아트</h4></div>
+<p>파도가 무너지고 꽃이 피어나는 순간을 입자와 빛의 궤적으로 그립니다.</p></div>
+</section>
+<section id="work" aria-label="작업물" aria-roledescription="캐러셀">
+<div class="showcase">
+<div class="work-head">
+<h2 class="micro label" lang="en">Selected work</h2>
+<h3 id="film-title" aria-live="polite" aria-atomic="true">Tide</h3>
+</div>
+<div class="cinema">
+<button type="button" class="film-side" id="film-prev" aria-label="이전 작품"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15.5 3.5 7 12l8.5 8.5"/></svg></button>
+<div class="film-frame">
+<video muted playsinline preload="none" aria-labelledby="film-title" hidden></video>
+<button type="button" class="film-cover" aria-label="Tide 재생">
+<img src="/films/tide.jpg" alt="" width="960" height="540" loading="lazy" draggable="false">
+<span class="film-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 20 12 7 19.5Z"/></svg>
+<span class="micro" lang="en">Play film</span><time>00:05</time></span>
+</button>
+</div>
+<button type="button" class="film-side" id="film-next" aria-label="다음 작품"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.5 3.5 17 12l-8.5 8.5"/></svg></button>
+</div>
+<div class="film-track" aria-label="작품 선택" role="group">
+<button type="button" data-file="tide" data-duration="00:05" aria-current="true" aria-label="Tide"></button>
+<button type="button" data-file="eclipse" data-duration="00:05" aria-label="Eclipse"></button>
+<button type="button" data-file="lotus" data-duration="00:05" aria-label="Lotus"></button>
+</div>
+<p class="film-status" role="status"></p>
+</div>
+</section>
+<section class="block" id="contact">
+<div class="micro label">Contact</div>
+<h2>Get in touch</h2>
+<p>데모용 주소입니다. 공개 전 실제 문의 주소로 바꿔 주세요.</p>
+<div class="mail"><a href="mailto:hello@example.com">hello@example.com <svg><use href="#out"/></svg></a>
+<button id="copy" hidden title="이메일 주소 복사" aria-label="이메일 주소 복사"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H3V3h12v2"/></svg></button>
+</div><div role="status" id="status"></div>
+</section>
+</main>
+<footer lang="en">
+<div class="footer-row">
+<strong class="company"><img src="/mark.svg" width="28" height="28" alt="">Luma Lab</strong>
+<a class="to-top" href="#studio">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</div>
+
+<div class="footer-row credits">
+<small>Luma Lab · Portfolio demo · <a href="https://github.com/TheIrumStudio/particle-studio/blob/main/LICENSE">Particle Studio 이용 조건</a></small>
+<a href="mailto:hello@example.com">hello@example.com</a>
+</div>
+</footer>
+<script type="module" src="/studio.js" integrity="{{SCRIPT_SRI}}"></script>
+</body></html>
