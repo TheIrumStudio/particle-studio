@@ -1,6 +1,6 @@
 # Particle Studio
 
-[AI에게 작업 맡기기](#ai에게-작업-맡기기) · [스킬과 플러그인](https://github.com/TheIrumStudio/creative-plugins)
+[AI에게 작업 맡기기](#ai에게-작업-맡기기) · [스킬과 플러그인](https://github.com/TheIrumStudio/creative-plugins) · [작품과 요청 예시](https://theirumstudio.github.io/creative-plugins/) · [MCP Registry](https://registry.modelcontextprotocol.io/?q=irum-creative-mcp)
 
 **3D 모델 하나를 14만 8천 개의 입자로 바꿔 보세요.** 고래에서 꽃으로, 다시 빛의 고리로 이어지는 장면을 브라우저에서 직접 돌려볼 수 있습니다.
 
