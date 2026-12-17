@@ -1,0 +1,51 @@
+{
+  "name": "particle-studio",
+  "version": "1.1.0",
+  "description": "Turn a static GLB into a morphing point cloud, light a Three.js gallery or design a procedural spell effect. Free for noncommercial use. Commercial use requires a paid license.",
+  "author": {
+    "name": "The Irum Studio Co., Ltd.",
+    "email": "support@theirumstudio.com",
+    "url": "https://theirumstudio.com/"
+  },
+  "homepage": "https://github.com/TheIrumStudio/particle-studio",
+  "repository": "https://github.com/TheIrumStudio/particle-studio",
+  "license": "LicenseRef-TheIrumStudio-Noncommercial-1.0",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "claude-code-plugin",
+    "codex-plugin",
+    "codex-skill",
+    "gemini-cli-extension",
+    "antigravity-plugin",
+    "github-copilot",
+    "cursor-skills",
+    "threejs",
+    "webgl2",
+    "glsl",
+    "vfx",
+    "point-cloud",
+    "particles",
+    "glb"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Particle Studio",
+    "shortDescription": "Animate particles and VFX",
+    "longDescription": "Turn a static GLB into a morphing point cloud, light a Three.js gallery or design a procedural spell effect. Free for noncommercial use. Commercial use requires a paid license. Node.js 22, npm, WebGL 2. Native VFX movie export requires macOS, clang++ and FFmpeg.",
+    "developerName": "The Irum Studio Co., Ltd.",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/TheIrumStudio/particle-studio",
+    "supportURL": "https://github.com/TheIrumStudio/particle-studio/issues",
+    "termsOfServiceURL": "https://github.com/TheIrumStudio/particle-studio/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Build a copper particle gallery from a GLB."
+    ],
+    "logo": "./assets/studio.png",
+    "composerIcon": "./assets/studio.png"
+  }
+}

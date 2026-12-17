@@ -1,0 +1,20 @@
+# Particle Studio
+
+> Turn a static GLB into a morphing point cloud, light a Three.js gallery or design a procedural spell effect. Free for noncommercial use. Commercial use requires a paid license.
+
+정적 GLB를 입자 조형물로 바꾸고 빛으로 전시실을 그리거나 게임 이펙트를 설계합니다.
+
+Node.js 22, npm, WebGL 2. Native VFX movie export requires macOS, clang++ and FFmpeg.
+
+## Skills
+
+- [particle-studio-site](https://raw.githubusercontent.com/TheIrumStudio/particle-studio/main/skills/particle-studio-site/SKILL.md): Build a particle gallery from a static model
+- [3d-effect-vfx](https://raw.githubusercontent.com/TheIrumStudio/particle-studio/main/skills/3d-effect-vfx/SKILL.md): Build and inspect procedural 3D game effects
+
+## Setup and terms
+
+- [Examples](https://github.com/TheIrumStudio/particle-studio#work-with-ai)
+- [한국어](https://github.com/TheIrumStudio/particle-studio/blob/main/README.ko.md)
+- [License](https://github.com/TheIrumStudio/particle-studio/blob/main/LICENSE)
+- [Paid commercial use](https://github.com/TheIrumStudio/particle-studio/blob/main/COMMERCIAL.md)
+- [Marketplace](https://github.com/TheIrumStudio/creative-plugins)

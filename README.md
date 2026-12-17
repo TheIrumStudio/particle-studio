@@ -1,5 +1,7 @@
 <div align="center">
 
+[Work with AI](#work-with-ai) · [Skills and plugins](https://github.com/TheIrumStudio/creative-plugins)
+
 # Particle Studio
 
 **Turn a GLB into 148,000 particles. Morph them into a whale, a phoenix or a black hole.**
@@ -82,20 +84,75 @@ The renderer draws 69,560 points on narrow or portrait screens. It downsamples f
 
 The portfolio template and VFX controls are in Korean. The gallery linked above has English controls. Optional native video export requires macOS, clang++, OpenGL and FFmpeg.
 
-## Optional Codex skills
-
-Copy either complete folder into your project's `.agents/skills/` directory. Keep its assets and license beside the instructions.
-
-- [particle-studio-site](skills/particle-studio-site/SKILL.md) — build a particle portfolio, tune the room and replace the silent films.
-- [3d-effect-vfx](skills/3d-effect-vfx/SKILL.md) — time a procedural effect, inspect multiple views and render a study.
-
-Try this prompt after installing the first skill.
-
-> $particle-studio-site Make a local study of my untextured GLB in scene 05. Use a copper palette, slow the morph to 3 seconds, and check the silhouette at desktop and phone widths. Keep it local.
 
 ## Share your experiment
 
 If this helped you learn a shader technique, a **star** helps others find the project. [Show a noncommercial remix or report a rendering issue](https://github.com/TheIrumStudio/particle-studio/issues). Include your browser, GPU if known, and a screenshot you have permission to share. Please keep private models and business details out of issues.
+
+## Work with AI
+
+Choose **one** setup for your assistant. Run commands in a terminal, reopen your agent, then paste a task below. The examples use local tools and need no paid model API in the scripts.
+
+**Local tools**  Node.js 22, npm, WebGL 2. Native VFX movie export requires macOS, clang++ and FFmpeg.
+
+### Install a plugin or skill
+
+**Claude Code**
+
+```sh
+claude plugin marketplace add TheIrumStudio/creative-plugins
+claude plugin install particle-studio@theirumstudio
+```
+
+**Codex CLI**
+
+```sh
+codex plugin marketplace add TheIrumStudio/creative-plugins
+codex plugin add particle-studio@theirumstudio
+```
+
+Register the [studio marketplace](https://github.com/TheIrumStudio/creative-plugins) once per client. For the following clients, run the matching block only.
+
+```sh
+# Google Antigravity
+agy plugin install https://github.com/TheIrumStudio/particle-studio
+
+# Gemini CLI
+gemini extensions install https://github.com/TheIrumStudio/particle-studio --ref=v1.1.0
+
+# GitHub Copilot CLI
+copilot plugin marketplace add TheIrumStudio/creative-plugins
+copilot plugin install particle-studio@theirumstudio
+
+# Cursor / Agent Skills
+npx skills add TheIrumStudio/particle-studio --skill particle-studio-site -a cursor
+```
+
+To choose a different agent or skill, run `npx skills add TheIrumStudio/particle-studio`. Alternatively, copy a complete skill folder from [skills/](skills/) to the project’s `.agents/skills/` or `.claude/skills/` directory. Keep its license and assets.
+
+### Give the agent a task
+
+In Claude Code, use the slash command for the installed plugin. For Codex, use the dollar-prefixed skill name. In Gemini, Antigravity, Copilot or Cursor, ask for the skill by name and paste the task.
+
+**[particle-studio-site](skills/particle-studio-site/SKILL.md)** · Claude Code `/particle-studio:particle-studio-site` · Codex `$particle-studio-site`
+
+> Create a local gallery using the built-in knot. Use copper particles in scene 5 and a three-second morph. Return Preview.html and check the silhouette at 1440 and 390 px.
+
+**With your own input**
+
+> Use my untextured sculpture.glb in scene 5. Check the file before embedding and keep all outputs local.
+
+**[3d-effect-vfx](skills/3d-effect-vfx/SKILL.md)** · Claude Code `/particle-studio:3d-effect-vfx` · Codex `$3d-effect-vfx`
+
+> Build the lotus effect in a local WebGL player. Pause at 2.83 s and check petal overlap from above and from the side. Return Studio.html.
+
+**With your own input**
+
+> Design an original tide effect with a clear crest at 1.4 seconds. Keep the center readable and test replay.
+
+For a chat assistant without local execution, attach the relevant SKILL.md or share its link and ask for a plan, file changes and commands. Ask it to label untested steps. A link alone cannot run your local tools.
+
+[Browse all five skills and the optional read-only MCP guide](https://github.com/TheIrumStudio/creative-plugins). [Free for noncommercial use](LICENSE). [Paid written agreement required before commercial use](COMMERCIAL.md).
 
 ## License
 

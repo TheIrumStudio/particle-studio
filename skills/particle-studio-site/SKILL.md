@@ -1,6 +1,6 @@
 ---
 name: particle-studio-site
-description: Three.js와 GLSL로 입자 조형물이 변하고 빛이 공간을 그리는 인터랙티브 랜딩페이지를 만든다. WebGL 포트폴리오의 안개, 반사, 3D 음파, 무음 영상 캐러셀을 제작하거나 기존 페이지에 이식할 때 사용한다.
+description: Build an interactive Three.js particle gallery, morph a GLB into a point cloud, or light a WebGL portfolio. Three.js와 GLSL로 입자 조형물이 변하고 빛이 공간을 그리는 인터랙티브 랜딩페이지를 만든다. WebGL 포트폴리오의 안개, 반사, 3D 음파, 무음 영상 캐러셀을 제작하거나 기존 페이지에 이식할 때 사용한다.
 ---
 
 # Particle Studio Site

@@ -1,0 +1,5 @@
+{
+  "name": "particle-studio",
+  "version": "1.1.0",
+  "description": "Turn a static GLB into a morphing point cloud, light a Three.js gallery or design a procedural spell effect. Free for noncommercial use. Commercial use requires a paid license."
+}
