@@ -127,3 +127,5 @@ Claude Code에서는 플러그인 명령을, Codex에서는 달러 기호가 붙
 © 2026 The Irum Studio Co., Ltd. [비영리 목적에 한해 무료](LICENSE)입니다. 광고·협찬·유료 납품·기업 홍보 등에는 사전 서면 계약이 필요합니다. [상업 이용 안내](COMMERCIAL.md) · [문의하기](mailto:support@theirumstudio.com)
 
 Three.js에는 [별도 MIT 라이선스](skills/particle-studio-site/assets/site/THREE-LICENSE.txt)가 적용됩니다.
+
+상업 이용 문의와 이용 등록(선택): [theirumstudio.com/license](https://theirumstudio.com/license/)
