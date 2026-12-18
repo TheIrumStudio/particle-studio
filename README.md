@@ -159,3 +159,5 @@ For a chat assistant without local execution, attach the relevant SKILL.md or sh
 © 2026 **The Irum Studio Co., Ltd.** · [Noncommercial use only](LICENSE) · [Commercial licensing](COMMERCIAL.md)
 
 The source is available for noncommercial use under the linked terms. Paid projects, advertising, client work and business promotion require a **separate written license in advance**. Contact [support@theirumstudio.com](mailto:support@theirumstudio.com). Three.js retains its [MIT license](skills/particle-studio-site/assets/site/THREE-LICENSE.txt).
+
+Commercial license inquiries and optional use registration: [theirumstudio.com/license](https://theirumstudio.com/license/en/)
